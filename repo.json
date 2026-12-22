@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Marshox",
+    "Name": "Grammar Chat",
+    "InternalName": "GrammarChat",
+    "AssemblyVersion": "0.47.0.0",
+    "Description": "Checks your text with an AI model or LanguageTool, drafts replies, and has an instant-messenger style window for tells and chat channels. Messages are only sent when you press Enter or Send in a messenger window.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Fix the grammar in your chat bar, and message people in instant-messenger windows.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/Marshox/GrammarChat-Release",
+    "IconUrl": "https://raw.githubusercontent.com/Marshox/GrammarChat-Release/main/icon.png",
+    "Changelog": "- Game words stay as you wrote them. Grammar checks now know they are FFXIV chat. Game slang and short forms (mit, LB3, o7, MSQ, ilvl, glam, job names...), the game's own names (places, duties, jobs, peoples, NPCs, enemies, items, mounts, minions), the names of people you chat with, your party and yourself, and your own words are found in each message, and the AI is told to keep exactly those. Fixing their capital letters is still allowed, and so is a plural.\n- Suggestions that change a protected word anyway are hidden (the popup says which word). When every suggestion did, the AI is asked once more, naming the word. Checks without the AI (LanguageTool) skip those words too.\n- Grammar tab, \"Game words\": switch each source on or off, edit \"My words\" (moved here from the LanguageTool settings, it was \"Ignored words\"), and try a message to see which words are kept. Right-click a change in Review changes to add your word to My words.\n- Everyday English words that are also names (Rose, Titan) only count as names when written with a capital mid-sentence; job short names that are words (WAR, ARM) only in capitals.\n- Voice typing (Smart tab, off by default). Hold Alt+V (change it in Keys) and speak; let go and what you said is typed where you are typing: the chat bar, a messenger window, another plugin's box or a game box. A small window shows it's listening, with a level meter. Speech-to-text by Groq (free tier), OpenAI, or your own Whisper server; choose the microphone and, if you like, the language. Game names are passed along to help the spelling. Silence isn't sent. \"Check grammar right after\" runs the check as soon as it's typed. Your voice is only recorded while you hold the key.\n- Friend memory (Smart tab, off by default). After a chat in tells goes quiet, your Reply model reads the new lines and keeps a short list about that friend: an exam on Friday, a job they're levelling, a house they're decorating. When they message you again, a \"Remember:\" line shows in their messenger window with Ask (puts a follow-up question in the message box, not sent), Done and Not now, and an optional reminder in the game chat that only you see. Reply drafts for that person can bring it up. The history browser shows what is remembered, with Done, Forget and \"Learn from this chat now\". Stored in friend-memory.json on your PC.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Marshox/GrammarChat-Release/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Marshox/GrammarChat-Release/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Marshox/GrammarChat-Release/main/latest.zip",
+    "LastUpdate": 1797949143,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
