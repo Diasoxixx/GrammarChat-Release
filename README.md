@@ -12,7 +12,7 @@ A Dalamud plugin for Final Fantasy XIV that fixes the grammar in your messages, 
 2. Under **Custom Plugin Repositories**, add this link, press **+**, then save:
 
    ```
-   https://raw.githubusercontent.com/Marshox/GrammarChat-Release/main/repo.json
+   https://raw.githubusercontent.com/Diasoxixx/GrammarChat-Release/main/repo.json
    ```
 3. Type `/xlplugins`, search for **Grammar Chat** and install it.
 
@@ -100,6 +100,7 @@ You use your own account and key, and the service may charge you.
 
 ## Good to know
 
+- The source code is at [Diasoxixx/GrammarChat](https://github.com/Diasoxixx/GrammarChat).
 - AI can make mistakes. Read a suggestion before you send it.
 - This is a personal project, not an official Dalamud plugin. It isn't made or supported by Square Enix or the Dalamud team.
 - Third-party tools are against the game's terms of service. Use it at your own risk.
